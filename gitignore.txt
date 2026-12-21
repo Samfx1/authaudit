@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.json
+!requirements.json
+*.pot
+*.hash
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bak
